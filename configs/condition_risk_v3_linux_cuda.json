@@ -1,0 +1,40 @@
+{
+  "schema": "condition-risk-offline-training-v1",
+  "dataset_dir": "../DATA/离线标注与分组数据集_v1_20261211",
+  "dataset_release_sha256": "01ce983f87321dc0e7db63e0cbd3b78a8f1498b11fa14ac629c658efdd3597c7",
+  "output_root": "../runs/新版图谱时序模型",
+  "check_output_root": "../outputs/新版模型接入验收",
+  "cci_policy": "constraint_consequence_index_v0_1.json",
+  "cci_policy_sha256": "56e6eec838a89577b42f7ea247840eb82bac973ad797a9419ac6e57449917360",
+  "variant": "M3",
+  "history_seconds": 30,
+  "model": {
+    "history_hidden": 64,
+    "head_hidden": 64,
+    "engineering_width": 32,
+    "graph_depth": 1,
+    "flat_hidden": 32,
+    "horizon": 240,
+    "channels": 3
+  },
+  "training": {
+    "seed": 11,
+    "device": "cuda",
+    "cpu_threads": 2,
+    "epochs": 200,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "lambda_summary": 1.0,
+    "patience": 25,
+    "minimum_epochs": 25,
+    "minimum_improvement": 1e-06,
+    "selection_metric": "validation_total_loss",
+    "deterministic": true
+  },
+  "evaluation_scope": "posthoc_development_holdout_not_prospective_frozen_test",
+  "formal_delivery_confirmed": false,
+  "automatic_test_after_training": false,
+  "collection_enabled": false
+}

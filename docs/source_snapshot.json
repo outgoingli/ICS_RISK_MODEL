@@ -1,0 +1,240 @@
+{
+  "schema": "model-code-export-v1",
+  "export_date_asia_shanghai": "2026-12-12",
+  "model_status": "existing_M0_M3_trajectory_prediction_and_external_CCI_no_new_score_head",
+  "copied_source_files": [
+    {
+      "path": "src/__init__.py",
+      "bytes": 39,
+      "source_unchanged": true,
+      "source_original_sha256": "2c2f3538b9194d441aa8ccfe435f3f94b5c25e301b8c390b77ace795821d71ae",
+      "published_sha256": "2c2f3538b9194d441aa8ccfe435f3f94b5c25e301b8c390b77ace795821d71ae",
+      "published_bytes": 39,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/__init__.py",
+      "bytes": 122,
+      "source_unchanged": true,
+      "source_original_sha256": "d82eb16a59af8a22df4a9a5b2b7fdc82a55d329e893633aa7c4b33c4f5af88ca",
+      "published_sha256": "d82eb16a59af8a22df4a9a5b2b7fdc82a55d329e893633aa7c4b33c4f5af88ca",
+      "published_bytes": 122,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/engineering.py",
+      "bytes": 36310,
+      "source_unchanged": true,
+      "source_original_sha256": "05a93efc2604cc2872d5faccc24ee90e5a1a00f89659566ee7bec649ffacadab",
+      "published_sha256": "05a93efc2604cc2872d5faccc24ee90e5a1a00f89659566ee7bec649ffacadab",
+      "published_bytes": 36310,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/models.py",
+      "bytes": 20436,
+      "source_unchanged": true,
+      "source_original_sha256": "60ab7197933af531810833e0de7fe22645f4fa6bd4e5ef624c2e6ef1e0778c71",
+      "published_sha256": "60ab7197933af531810833e0de7fe22645f4fa6bd4e5ef624c2e6ef1e0778c71",
+      "published_bytes": 20436,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/offline_data.py",
+      "bytes": 15676,
+      "source_unchanged": true,
+      "source_original_sha256": "6b2642fec0754c0847ab28746b36069f476e892ec6784d00f59ac00147e7c331",
+      "published_sha256": "6b2642fec0754c0847ab28746b36069f476e892ec6784d00f59ac00147e7c331",
+      "published_bytes": 15676,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/offline_model.py",
+      "bytes": 9629,
+      "source_unchanged": true,
+      "source_original_sha256": "4dbf1341d003a54f1471d93826e130a654d1969a87d37b0ddee04c441d96c6ed",
+      "published_sha256": "4dbf1341d003a54f1471d93826e130a654d1969a87d37b0ddee04c441d96c6ed",
+      "published_bytes": 9629,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/offline_evaluation.py",
+      "bytes": 23529,
+      "source_unchanged": true,
+      "source_original_sha256": "567dcff06c2787bcbf4a59dfe12d597215a8360595c05b806dda38bfab0044c0",
+      "published_sha256": "567dcff06c2787bcbf4a59dfe12d597215a8360595c05b806dda38bfab0044c0",
+      "published_bytes": 23529,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/offline_runner.py",
+      "bytes": 22600,
+      "source_unchanged": true,
+      "source_original_sha256": "9576f45f47d04f712d2cb072d5d88bbb09b92ab75b773194942d8577adfd51d3",
+      "published_sha256": "9576f45f47d04f712d2cb072d5d88bbb09b92ab75b773194942d8577adfd51d3",
+      "published_bytes": 22600,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/condition_risk_v3/portable_paths.py",
+      "bytes": 5279,
+      "source_unchanged": true,
+      "source_original_sha256": "963db3944ee0b7109cc966ac95b602c46295f8c75d9b8dbcc5604254c588a724",
+      "published_sha256": "963db3944ee0b7109cc966ac95b602c46295f8c75d9b8dbcc5604254c588a724",
+      "published_bytes": 5279,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory/__init__.py",
+      "bytes": 100,
+      "source_unchanged": true,
+      "source_original_sha256": "77c45f0d693cc536dcd526b294ba96a980d59b2be201caed67b1452a5573d584",
+      "published_sha256": "77c45f0d693cc536dcd526b294ba96a980d59b2be201caed67b1452a5573d584",
+      "published_bytes": 100,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory/model.py",
+      "bytes": 5073,
+      "source_unchanged": true,
+      "source_original_sha256": "ec0259cc6d286783c5b9b907c426424426c6444162d95684e9193b0d1e539b5a",
+      "published_sha256": "ec0259cc6d286783c5b9b907c426424426c6444162d95684e9193b0d1e539b5a",
+      "published_bytes": 5073,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory/losses.py",
+      "bytes": 4783,
+      "source_unchanged": true,
+      "source_original_sha256": "ca9b34778c0bf8474d29c9969cd6d43dfef5af687d548b53fdbc4d5c1ce36bb3",
+      "published_sha256": "ca9b34778c0bf8474d29c9969cd6d43dfef5af687d548b53fdbc4d5c1ce36bb3",
+      "published_bytes": 4783,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory_v2/__init__.py",
+      "bytes": 75,
+      "source_unchanged": true,
+      "source_original_sha256": "07ae47d8c48b2ad9f5b030e5df61225d56bf9a2dc2fa206a15b8b0984a7c3abd",
+      "published_sha256": "07ae47d8c48b2ad9f5b030e5df61225d56bf9a2dc2fa206a15b8b0984a7c3abd",
+      "published_bytes": 75,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory_v2/model.py",
+      "bytes": 5980,
+      "source_unchanged": true,
+      "source_original_sha256": "0c33d7502fd61c09aa56fb72d534b5b987b4b72f4e7c2879eb24859cd1bf16c1",
+      "published_sha256": "0c33d7502fd61c09aa56fb72d534b5b987b4b72f4e7c2879eb24859cd1bf16c1",
+      "published_bytes": 5980,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "src/trajectory_v2/losses.py",
+      "bytes": 7367,
+      "source_unchanged": true,
+      "source_original_sha256": "fc7c829f2c3addd34146dd9373adacbe818ba25f8c394d52555b7e96631c61b4",
+      "published_sha256": "fc7c829f2c3addd34146dd9373adacbe818ba25f8c394d52555b7e96631c61b4",
+      "published_bytes": 7367,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tools/offline_annotated_dataset_loader.py",
+      "bytes": 2493,
+      "source_unchanged": true,
+      "source_original_sha256": "cfcc33bb68146c945a181cde29f4ad733f806806e9b8dc50caf8c61a566184e6",
+      "published_sha256": "cfcc33bb68146c945a181cde29f4ad733f806806e9b8dc50caf8c61a566184e6",
+      "published_bytes": 2493,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tools/accept_linux_deployment.py",
+      "bytes": 11902,
+      "source_unchanged": true,
+      "source_original_sha256": "ea93ef0c188803f172db6f1a8bba04e8cb01420c09e6b58a22c49270930a1e9c",
+      "published_sha256": "ea93ef0c188803f172db6f1a8bba04e8cb01420c09e6b58a22c49270930a1e9c",
+      "published_bytes": 11902,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_engineering.py",
+      "bytes": 21334,
+      "source_unchanged": true,
+      "source_original_sha256": "6c80c0a63bba654fc5d6148772d84c6be6b538c8bfe514c27618a92cb3f381f9",
+      "published_sha256": "6c80c0a63bba654fc5d6148772d84c6be6b538c8bfe514c27618a92cb3f381f9",
+      "published_bytes": 21334,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_models.py",
+      "bytes": 11581,
+      "source_unchanged": true,
+      "source_original_sha256": "a477d14b0a4770311ad73d5c849c9190827311ab66827d6f6ee5003526ea9e56",
+      "published_sha256": "a477d14b0a4770311ad73d5c849c9190827311ab66827d6f6ee5003526ea9e56",
+      "published_bytes": 11581,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_offline_data.py",
+      "bytes": 8119,
+      "source_unchanged": true,
+      "source_original_sha256": "da4ac250cf10500215305db3a19f54bfcf9fcce6eb7f82c8b1537e692b08da39",
+      "published_sha256": "da4ac250cf10500215305db3a19f54bfcf9fcce6eb7f82c8b1537e692b08da39",
+      "published_bytes": 8119,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_offline_model.py",
+      "bytes": 6684,
+      "source_unchanged": true,
+      "source_original_sha256": "b69267e7246d27c3f9912506cfb89fad014e3245f5d6e8219fe467ee61b2a121",
+      "published_sha256": "b69267e7246d27c3f9912506cfb89fad014e3245f5d6e8219fe467ee61b2a121",
+      "published_bytes": 6684,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_offline_evaluation.py",
+      "bytes": 16740,
+      "source_unchanged": true,
+      "source_original_sha256": "fd41306ba04a4cb299ca49b5cc8d5288961741f77affb58bfefc7fd636323068",
+      "published_sha256": "fd41306ba04a4cb299ca49b5cc8d5288961741f77affb58bfefc7fd636323068",
+      "published_bytes": 16740,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_offline_runner.py",
+      "bytes": 10813,
+      "source_unchanged": true,
+      "source_original_sha256": "69b4c72e4b2137569100378ca97589ed6607e33666c7f5657009ddbbe26759fb",
+      "published_sha256": "69b4c72e4b2137569100378ca97589ed6607e33666c7f5657009ddbbe26759fb",
+      "published_bytes": 10813,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_condition_risk_v3_portable_paths.py",
+      "bytes": 5422,
+      "source_unchanged": true,
+      "source_original_sha256": "6a50233804565052d5272037796ab6102c7c8f5695048deda381b68b1e99104f",
+      "published_sha256": "6a50233804565052d5272037796ab6102c7c8f5695048deda381b68b1e99104f",
+      "published_bytes": 5422,
+      "line_endings_normalized_to_LF": false
+    },
+    {
+      "path": "tests/test_linux_deployment_acceptance.py",
+      "bytes": 6808,
+      "source_unchanged": true,
+      "source_original_sha256": "e3326e007d17c27ac497c5d7fd7d712c5175515f4f01441e25a11c1d6402de3b",
+      "published_sha256": "e3326e007d17c27ac497c5d7fd7d712c5175515f4f01441e25a11c1d6402de3b",
+      "published_bytes": 6808,
+      "line_endings_normalized_to_LF": false
+    }
+  ],
+  "source_cci_sha256": "519a7e30da4f49990f3e2c8bdca7a6d4fe42580c3f767e4f93f16028aa20e0c2",
+  "published_cci_sha256": "56e6eec838a89577b42f7ea247840eb82bac973ad797a9419ac6e57449917360",
+  "cci_change": "Only private source_specification path replaced; score formulas and historical task scope unchanged. Configuration hash updated to published policy.",
+  "data_included": false,
+  "weights_included": false,
+  "collection_executed": false,
+  "formal_training_executed": false,
+  "text_export": "Python text normalized to LF; ASTs identical to source. Source bytes and original hashes remain unchanged."
+}

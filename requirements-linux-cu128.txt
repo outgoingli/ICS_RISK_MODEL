@@ -1,0 +1,4 @@
+# Verified server environment: Python 3.12, RTX 5090, PyTorch CUDA 12.8.
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==2.1.2
+torch==2.7.1+cu128

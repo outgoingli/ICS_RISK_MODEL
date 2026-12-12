@@ -1,0 +1,29 @@
+{
+  "schema": "code-only-upload-validation-v1",
+  "date_asia_shanghai": "2026-12-12",
+  "checks": {
+    "model_unit_tests_run": 110,
+    "model_tests_skipped_missing_private_data": 3,
+    "deployment_unit_tests_run": 5,
+    "tests_passed": 112,
+    "tests_failed": 0,
+    "copied_python_ASTs_equal": true,
+    "original_source_hashes_unchanged": true,
+    "private_credential_pattern_findings": [],
+    "policy_changed_fields": [
+      "source_specification"
+    ],
+    "formulas_unchanged": true
+  },
+  "scope": {
+    "real_dataset_loaded": false,
+    "formal_training_executed": false,
+    "synthetic_two_epoch_protocol_test_executed": true,
+    "collection_executed": false,
+    "GPU_verified_in_this_local_check": false
+  },
+  "commands": [
+    "python -B -m unittest discover -s tests -p 'test_condition_risk_v3_*.py' -v",
+    "python -B -m unittest discover -s tests -p 'test_linux_deployment_acceptance.py' -v"
+  ]
+}

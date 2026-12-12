@@ -1,0 +1,4 @@
+# Version used by the verified Linux deployment. Choose a CUDA/CPU wheel
+# explicitly using the environment-specific requirements below when needed.
+numpy==2.1.2
+torch==2.7.1

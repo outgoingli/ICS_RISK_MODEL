@@ -1,0 +1,52 @@
+{
+  "schema": "constraint-consequence-index-policy",
+  "name": "Constraint Consequence Index v0.1",
+  "version": "0.1",
+  "status": "frozen_from_explicit_user_specification",
+  "task_id": "simpleTE-continuous-production-reference",
+  "task_version": "1.0.0",
+  "window_process_seconds": 120.0,
+  "bin_width_process_seconds": 0.5,
+  "constraints": {
+    "level": {
+      "id": "L3.level",
+      "lower_percent": 42.0,
+      "upper_percent": 46.0,
+      "endpoints_allowed": true,
+      "formula": "100*violation_duration/H"
+    },
+    "pressure": {
+      "id": "L3.pressure",
+      "upper_kpa": 3000.0,
+      "equality_violates": true,
+      "formula": "100*violation_duration/H"
+    },
+    "quantity": {
+      "id": "L3.quantity",
+      "required_kmol": 3.0,
+      "requires_confirmed_task_metering_boundary": true,
+      "formula": "100*clip((required-Q)/required,0,1)"
+    }
+  },
+  "aggregation": "maximum_of_applicable_components",
+  "incomplete_aggregation": "full_score_null; retain known component maximum and score bounds; status_partial_or_unknown",
+  "event_floor": null,
+  "peak_amplitude_in_score": false,
+  "L1_L2_additive_damage_score": false,
+  "physical_invalidity_additive_damage_score": false,
+  "default_outlet_boundary_confirmed": false,
+  "conditional_outlet_analysis": "Separately report the sensitivity index assuming F4 is the task meter; it never replaces the full task index or changes the frozen task",
+  "numeric_threshold_slack": 0.0,
+  "score_range": [
+    0.0,
+    100.0
+  ],
+  "risk_grade_cutoffs": null,
+  "learned_severity_head": false,
+  "probability_calibrated": false,
+  "independent_severity_supervision": false,
+  "source_specification": "Archived user-approved CCI v0.1 task specification, sections 5-8 (private source not distributed)",
+  "source_specification_sha256": "3be2ca90576d6d2984a3081c2cc2c1f010e8f650000fd0b93df7def864a2ab08",
+  "zero_meaning": "Zero applies only to this task/window/evidence scope and is not universal safety",
+  "hundred_meaning": "Maximum standardized violation in this experimental index, not100percent accident probability"
+}

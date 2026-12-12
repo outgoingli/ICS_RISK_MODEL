@@ -1,0 +1,47 @@
+# Private datasets, collected evidence and generated runs stay local.
+/DATA/
+/data/
+/datasets/
+/runs/
+/outputs/
+/tmp/
+/o/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pcap
+*.pcapng
+*.tar.gz
+*.zip
+*.jsonl
+
+# Credentials and machine-local configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+
+# Python and editor artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+build/
+dist/
+*.egg-info/
+*.log
+Thumbs.db
+.DS_Store
